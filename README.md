@@ -1,112 +1,53 @@
-# 📚 Poetry Bookshelf
+<div align="center">
 
-A modern and responsive poetry discovery web application built with **React.js**. The application enables users to search, browse, and read poems from various authors through an elegant and intuitive interface.
+# Poetry Bookshelf
 
-## 🌐 Live Demo
+**Author website for Azra Naz, an Urdu and Punjabi poet with six published books.**
 
-https://poetry-bookshelf.vercel.app/
+![HTML5](https://img.shields.io/badge/HTML5-D9481F?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![Vercel](https://img.shields.io/badge/Hosted%20on-Vercel-000000?logo=vercel&logoColor=white)
 
----
+[**Visit the live site**](https://poetry-bookshelf.vercel.app/)
 
-## ✨ Features
+<img src="docs/preview.jpg" width="900" alt="Poetry Bookshelf home page">
 
-- 🔍 Search poems instantly
-- ✍ Browse poems by different authors
-- 📖 Read complete poems
-- ⚡ Fast and responsive interface
-- 📱 Mobile-friendly design
-- 🔄 Dynamic API integration
-- ⏳ Loading indicators
-- 🚨 Error handling
+</div>
 
----
+## Overview
 
-## 🛠 Tech Stack
+A fast, single-page portfolio that introduces the poet, presents her books and points readers to her evening poetry broadcast. It is plain HTML and CSS, so there is nothing to compile.
 
-- React.js
-- JavaScript (ES6+)
-- HTML5
-- CSS3
-- REST API
-- Vercel
+## What is on the page
 
----
+- **Introduction** with a portrait and a short biography
+- **Featured books**, six titles with covers, descriptions and download links
+- **About the author**, her background and writing journey
+- **Contact** links to TikTok and Facebook
+- A layout that adapts to phones, tablets and desktops
 
-## 📂 Project Structure
+## The books
 
-```
-src/
- ├── components/
- ├── pages/
- ├── assets/
- ├── hooks/
- ├── services/
- ├── utils/
- ├── App.js
- └── index.js
-```
+<p>
+<img src="images/sham-da-bhulliya.png" height="150" alt="Sham Da Bhulliya">
+<img src="images/rozan-e-zindan.png" height="150" alt="Rozan-e-Zindan">
+<img src="images/pas-e-divar.png" height="150" alt="Pass-e-Divar">
+<img src="images/dasht-e-jaan.png" height="150" alt="Dasht-e-Jaan">
+<img src="images/daira.png" height="150" alt="Daira">
+<img src="images/mera-ishq.png" height="150" alt="Mera Ishq">
+</p>
 
----
-
-## 🚀 Installation
-
-Clone the repository
+## Run it locally
 
 ```bash
-git clone https://github.com/yourusername/poetry-bookshelf.git
-```
-
-Navigate to the project
-
-```bash
-cd poetry-bookshelf
-```
-
-Install dependencies
-
-```bash
+git clone https://github.com/AsadAli2k18/Poetry-Bookshelf.git
+cd Poetry-Bookshelf
 npm install
-```
-
-Start the development server
-
-```bash
 npm start
 ```
 
-Build for production
+It opens on `http://localhost:8080`. You can also just open `index.html` in a browser.
 
-```bash
-npm run build
-```
+## Rights
 
----
-
-## 🎯 Learning Outcomes
-
-This project helped strengthen my understanding of:
-
-- React Components
-- Hooks
-- State Management
-- API Integration
-- Responsive UI Design
-- Conditional Rendering
-- Component Reusability
-- Modern JavaScript (ES6+)
-
----
-
-## 📸 Screenshots
-
-_Add screenshots here._
-
----
-
-## 🌍 Live Website
-
-https://poetry-bookshelf.vercel.app/
-
-## 📄 License
-
-This project is open source and available under the MIT License.
+The poems, book covers and photographs belong to Azra Naz.
